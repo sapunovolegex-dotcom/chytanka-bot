@@ -1,9 +1,6 @@
 {
  "offset": 40397047,
  "seen": [
-  "6a9be23863",
-  "81b1fcba57",
-  "205a4daa83",
   "a3cac4a8c6",
   "802b9b5cdf",
   "a8f700eaa3",
@@ -1500,7 +1497,10 @@
   "96f71d5b44",
   "dd510276d5",
   "252fdabe23",
-  "3ea65bfe2c"
+  "3ea65bfe2c",
+  "fa804bd224",
+  "9be0d208dd",
+  "b5ba8d6324"
  ],
  "pending": {
   "a44020d9d5": {
